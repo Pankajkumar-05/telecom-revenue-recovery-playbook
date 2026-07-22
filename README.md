@@ -4,12 +4,7 @@
 
 ---
 
-## 🏆 Project Scores
-| Dimension | Score |
-|---|---|
-| Resume Value | 9 / 10 |
-| Interview Value | 10 / 10 |
-| ATS Value | 10 / 10 |
+
 
 ---
 
