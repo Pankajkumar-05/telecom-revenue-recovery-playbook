@@ -1,0 +1,18 @@
+Feature,SHAP_Importance,Feature_Label
+Contract,0.6201614,Contract Type
+charge_ratio,0.47342533,Charge-to-History Ratio
+MonthlyCharges,0.4588687,Monthly Charges
+elec_check,0.25415638,Electronic Check Payment
+tenure,0.23936707,Customer Tenure (months)
+InternetService,0.1905485,Internet Service Type
+is_month_to_month,0.17313932,Month-to-Month Contract
+TotalCharges,0.16779158,Total Charges
+TechSupport,0.15185954,Tech Support Add-on
+OnlineSecurity,0.13784043,Online Security
+SeniorCitizen,0.10714077,Senior Citizen
+MultipleLines,0.091053426,Multiple Lines
+PaymentMethod,0.0733433,Payment Method
+service_count,0.038201712,Number of Services
+StreamingTV,0.031960055,Streaming TV
+no_tech_support,0.022180025,No Tech Support
+StreamingMovies,0.020453287,Streaming Movies

@@ -1,0 +1,13 @@
+Contract,tenure_band,customers,churned,revenue_at_risk,churn_rate_pct
+Month-to-month,New (0-12m),692,384,11226285.54,55.5
+Month-to-month,Growing (12-24m),610,336,10100425.38,55.1
+Month-to-month,Established (24-48m),1271,444,18516261.72,34.9
+One year,New (0-12m),264,87,4520968.96,33.0
+Two year,Growing (12-24m),275,83,4629774.63,30.2
+One year,Growing (12-24m),245,69,4167977.28,28.2
+Two year,New (0-12m),261,63,4318674.01,24.1
+Month-to-month,Loyal (48+m),1275,287,15321092.61,22.5
+One year,Established (24-48m),504,52,7126799.66,10.3
+Two year,Established (24-48m),566,54,8194785.46,9.5
+One year,Loyal (48+m),508,25,5947286.78,4.9
+Two year,Loyal (48+m),572,24,6723681.58,4.2

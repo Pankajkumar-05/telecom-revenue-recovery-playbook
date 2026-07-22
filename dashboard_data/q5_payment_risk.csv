@@ -1,0 +1,5 @@
+PaymentMethod,customers,churn_rate,avg_bill,revenue_at_risk
+Electronic check,2351,0.34,5681.48,33646498.29
+Bank transfer (automatic),1640,0.24,5672.72,23457629.46
+Mailed check,1615,0.24,5661.72,23079688.09
+Credit card (automatic),1437,0.23,5658.08,20610197.77

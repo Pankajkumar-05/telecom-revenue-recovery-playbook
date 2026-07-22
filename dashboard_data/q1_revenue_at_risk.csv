@@ -1,0 +1,5 @@
+clv_segment,customers,avg_clv,churn_rate,revenue_at_risk,avg_monthly
+Low Value,1761,22175.0,0.0,11663145.0,2456.0
+Medium Value,1761,46385.0,0.0,30654339.0,6124.0
+High Value,1761,70833.0,0.0,28721051.0,6498.0
+Premium,1760,104682.0,0.0,29755478.0,7604.0
